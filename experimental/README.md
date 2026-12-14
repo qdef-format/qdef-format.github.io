@@ -11,3 +11,7 @@ reason, so the question isn't re-litigated.
 | File | Question |
 |---|---|
 | [`self-describing-labels.md`](./self-describing-labels.md) | How can one scan give a human-readable label *and* a parseable structure without storing the data twice? |
+| [`record-shape.md`](./record-shape.md) | Can the Record grammar be flatter (`[typeId, map?, sub*]`, namespace and annotations as header keys)? |
+| [`layering-and-scope.md`](./layering-and-scope.md) | What belongs in QDEF core versus the stdlib versus applications? |
+| [`lessons-from-other-formats.md`](./lessons-from-other-formats.md) | What do MicroPython ROMFS, NZCP and TagDrop show? |
+| [`credential-profile.md`](./credential-profile.md) | Sketch of a signed-credential profile with test vectors. |
