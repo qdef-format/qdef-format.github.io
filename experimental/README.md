@@ -15,3 +15,5 @@ reason, so the question isn't re-litigated.
 | [`layering-and-scope.md`](./layering-and-scope.md) | What belongs in QDEF core versus the stdlib versus applications? |
 | [`lessons-from-other-formats.md`](./lessons-from-other-formats.md) | What do MicroPython ROMFS, NZCP and TagDrop show? |
 | [`credential-profile.md`](./credential-profile.md) | Sketch of a signed-credential profile with test vectors. |
+| [`LABEL-SPEC-DRAFT.md`](./LABEL-SPEC-DRAFT.md) | Draft amendment: labels (key `1`) that reference the Record's own fields, with test vectors. |
+| [`DISCUSSION.md`](./DISCUSSION.md) | Record of the design conversation: what was read, what changed, what is decided and open. |
